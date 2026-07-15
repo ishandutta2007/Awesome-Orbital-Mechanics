@@ -29,11 +29,11 @@ The orbital mechanics field is rich with open-source libraries and tools for res
 
 ### Featured Projects
 
-- **[Orekit](https://github.com/CS-SI/orekit)** — Mature, high-fidelity Java library used in real missions. Excellent for precise orbit determination.<grok-card data-id="804ace" data-type="citation_card" data-plain-type="render_inline_citation" ></grok-card>
+- **[Poliastro](https://github.com/poliastro/poliastro)** [![GitHub stars](https://img.shields.io/github/stars/poliastro/poliastro?style=social&color=white)](https://github.com/poliastro/poliastro/stargazers) — Modern Python package for quick orbital analysis and visualization. Great for prototyping.<grok-card data-id="f809d1" data-type="citation_card" data-plain-type="render_inline_citation" ></grok-card>
 
-- **[Poliastro](https://github.com/poliastro/poliastro)** — Modern Python package for quick orbital analysis and visualization. Great for prototyping.<grok-card data-id="f809d1" data-type="citation_card" data-plain-type="render_inline_citation" ></grok-card>
+- **[Orekit](https://github.com/CS-SI/orekit)** [![GitHub stars](https://img.shields.io/github/stars/CS-SI/orekit?style=social&color=white)](https://github.com/CS-SI/orekit/stargazers) — Mature, high-fidelity Java library used in real missions. Excellent for precise orbit determination.<grok-card data-id="804ace" data-type="citation_card" data-plain-type="render_inline_citation" ></grok-card>
 
-- **[GMAT](https://github.com/agiweb/gmat)** — NASA's configurable mission analysis tool with GUI and scripting.<grok-card data-id="2f9826" data-type="citation_card" data-plain-type="render_inline_citation" ></grok-card>
+- **[GMAT](https://github.com/agiweb/gmat)** [![GitHub stars](https://img.shields.io/github/stars/agiweb/gmat?style=social&color=white)](https://github.com/agiweb/gmat/stargazers) — NASA's configurable mission analysis tool with GUI and scripting.<grok-card data-id="2f9826" data-type="citation_card" data-plain-type="render_inline_citation" ></grok-card>
 
 ### Additional Open-Source Tools
 - **[Astropy](https://www.astropy.org)** — Core astronomy library with coordinates and time handling.
