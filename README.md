@@ -3,7 +3,7 @@
 # Awesome-Orbital-Mechanics
 ## 🌌 Top Orbital Mechanics Softwares & Open-Source Alternatives
 
-A curated guide to leading **orbital mechanics softwares** (like Orekit, Poliastro, General Mission Analysis Tool (GMAT)) and their **open-source/self-hosted equivalents**. 
+A curated guide to leading **orbital mechanics softwares** (like Orekit, Poliastro, General Mission Analysis Tool (GMAT)) and their **open-source/self-hosted equivalents**. This ultimate directory is designed for aerospace engineers, researchers, and hobbyists looking for the best tools in orbit propagation, astrodynamics, mission design, and space trajectory analysis. 
 
 **Open-source solutions are emphasized** for simulation, trajectory analysis, and mission design in aerospace engineering.
 
