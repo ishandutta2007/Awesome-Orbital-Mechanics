@@ -12,9 +12,12 @@ A curated guide to leading **orbital mechanics softwares** (like Orekit, Poliast
 While most tools in this domain are open-source or academic, commercial and NASA tools provide comprehensive mission analysis capabilities.
 
 ### Leading Options
-- **[Orekit](https://orekit.org)** — Powerful Java library for operational space flight dynamics.
-- **[Poliastro](https://poliastro.space)** — Pure Python library for astrodynamics and orbital mechanics.
-- **[General Mission Analysis Tool (GMAT)](https://gmat.gsfc.nasa.gov)** — NASA's open framework for mission design and optimization.
+
+| Product | Description | Pricing | Free Tier Limit | Company Size |
+|---------|-------------|---------|-----------------|--------------|
+| **[General Mission Analysis Tool (GMAT)](https://gmat.gsfc.nasa.gov)** | NASA's open framework for mission design and optimization. | Free (Open Source) | Unlimited | $30B (NASA) |
+| **[Orekit](https://orekit.org)** | Powerful Java library for operational space flight dynamics. | Free (Open Source) | Unlimited | $300M (CS Group) |
+| **[Poliastro](https://poliastro.space)** | Pure Python library for astrodynamics and orbital mechanics. | Free (Open Source) | Unlimited | N/A (Open Source) |
 
 These tools support propagation, maneuvers, coverage analysis, and more for satellites and interplanetary missions.
 
