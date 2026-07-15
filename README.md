@@ -1,7 +1,7 @@
 ![Banner](assets/banner.svg)
 
 # Awesome-Orbital-Mechanics
-## Top Orbital Mechanics Softwares & Open-Source Alternatives
+## 🌌 Top Orbital Mechanics Softwares & Open-Source Alternatives
 
 A curated guide to leading **orbital mechanics softwares** (like Orekit, Poliastro, General Mission Analysis Tool (GMAT)) and their **open-source/self-hosted equivalents**. 
 
@@ -9,7 +9,7 @@ A curated guide to leading **orbital mechanics softwares** (like Orekit, Poliast
 
 ---
 
-## SaaS / Cloud-Hosted or Commercial Orbital Mechanics Software
+## ☁️ SaaS / Cloud-Hosted or Commercial Orbital Mechanics Software
 
 While most tools in this domain are open-source or academic, commercial and NASA tools provide comprehensive mission analysis capabilities.
 
@@ -25,7 +25,7 @@ These tools support propagation, maneuvers, coverage analysis, and more for sate
 
 ---
 
-## Open-Source / Self-Hosted Alternatives
+## 🛠️ Open-Source / Self-Hosted Alternatives
 
 The orbital mechanics field is rich with open-source libraries and tools for research, education, and operations.
 
@@ -48,7 +48,7 @@ The orbital mechanics field is rich with open-source libraries and tools for res
 
 ---
 
-## Comparison
+## 📊 Comparison
 
 | Aspect              | Commercial/NASA Tools                 | Open-Source Ecosystem                      |
 |---------------------|---------------------------------------|--------------------------------------------|
@@ -60,7 +60,7 @@ The orbital mechanics field is rich with open-source libraries and tools for res
 
 ---
 
-## Getting Started
+## 🏁 Getting Started
 
 1. Choose language preference (Java for Orekit, Python for Poliastro).
 2. Install via conda/pip or build from source.
@@ -68,7 +68,7 @@ The orbital mechanics field is rich with open-source libraries and tools for res
 4. Integrate visualization (Matplotlib, Cesium).
 5. Validate against known ephemerides.
 
-## Contributing
+## 🤝 Contributing
 
 Feel free to submit PRs to expand this list with more projects, tools, or comparisons!
 
