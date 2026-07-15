@@ -1,6 +1,11 @@
 ![Banner](assets/banner.svg)
 
 # Awesome-Orbital-Mechanics
+
+<div align="center">
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+</div>
+
 ## 🌌 Top Orbital Mechanics Softwares & Open-Source Alternatives
 
 A curated guide to leading **orbital mechanics softwares** (like Orekit, Poliastro, General Mission Analysis Tool (GMAT)) and their **open-source/self-hosted equivalents**. This ultimate directory is designed for aerospace engineers, researchers, and hobbyists looking for the best tools in orbit propagation, astrodynamics, mission design, and space trajectory analysis. 
